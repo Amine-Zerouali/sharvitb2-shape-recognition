@@ -1,0 +1,7 @@
+Methode;6_classes;12_classes;18_classes
+kNN_ART;98.61;94.44;90.74
+kNN_GFD;98.61;95.83;97.22
+kNN_ZRK;100.00;97.22;90.28
+kNN_YNG;97.22;89.58;82.41
+kNN_SA;79.17;74.31;63.89
+Vote_Majoritaire;100.00;97.22;97.22
