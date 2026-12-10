@@ -368,9 +368,18 @@ python step2d_svm.py --root "=Signatures" --csv step2d_svm_results.csv
 | k-NN SA | 79,17 % | 74,31 % | 63,89 % |
 | **Vote majoritaire** | **100,00 %** | **97,22 %** | **97,22 %** |
 
-![Courbes Précision/Rappel (6 classes, K=12)](pr_curves_6classes.png)
+<table>
+  <tr>
+    <td><img src="pr_curves_6classes.png" alt="Mode 4-voisins" width="500"/></td>
+    <td><img src="scaling_6_12_18.png" alt="Mode 8-voisins" width="500"/></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Courbes Précision/Rappel (6 classes, K=12)</b></td>
+    <td align="center"><b>Taux de reconnaissance selon le nombre de classes</b></td>
+  </tr>
+</table>
 
-![Taux de reconnaissance selon le nombre de classes](scaling_6_12_18.png)
+
 
 **Observations :**
 
